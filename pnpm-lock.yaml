@@ -846,7 +846,7 @@ importers:
         specifier: ^6.2.0
         version: 6.2.0(webpack@5.113.0)
       jimp:
-        specifier: ^1.6.1
+        specifier: ^1.7.0
         version: 1.7.0(supports-color@11.0.0)
       monaco-editor:
         specifier: 0.57.0
