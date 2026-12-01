@@ -16,7 +16,7 @@ import createSessionObject from './object/create-session-object';
 import createObject from './object/create-object';
 import get from './object/get-generic-object';
 import raceWithAbort from './utils/abort-utils';
-import flagsFn from './flags/flags';
+import flagsFn, { mergeFlags } from './flags/flags';
 import { create as typesFn } from './sn/types';
 import uid from './object/uid';
 import eventmixin from './selections/event-mixin';
@@ -85,11 +85,19 @@ const DEFAULT_SNAPSHOT_CONFIG = /** @lends SnapshotConfiguration */ {
  */
 
 /**
+ * Resolves whether a flag is enabled. Called on each flag check.
+ * @callback FlagResolver
+ * @param {string} flag
+ * @returns {boolean}
+ */
+
+/**
  * @interface Configuration
  * @property {LoadFallback=} load Fallback load function for missing types
  * @property {Context=} context Settings for the rendering instance
  * @property {Array<TypeInfo>=} types Visualization types to register
  * @property {Array<ThemeInfo>=} themes Themes to register
+ * @property {(Record<string, boolean>|FlagResolver)=} flags Feature flags. Objects override explicit keys from earlier scopes; a function replaces all earlier flags, including built-in defaults. Later objects override explicit keys and delegate other flags to the function.
  * @property {object=} hostConfig Qlik api compatible host config, see https://github.com/qlik-oss/qlik-api-ts/blob/main/docs/authentication.md#the-host-config
  * @property {object=} anything
  * @example
@@ -185,7 +193,7 @@ const mergeConfigs = (base, c) => ({
   },
   types: mergeArray(base.types, c.types),
   themes: mergeArray(base.themes, c.themes),
-  flags: mergeObj(base.flags, c.flags),
+  flags: mergeFlags(base.flags, c.flags),
   hostConfig: c.hostConfig || base.hostConfig,
   anything: mergeObj(base.anything, c.anything),
 });

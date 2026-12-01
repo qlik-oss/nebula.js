@@ -305,6 +305,7 @@ declare namespace stardust {
     interface Configuration {
         anything?: object;
         context?: stardust.Context;
+        flags?: Record<string, boolean> | stardust.FlagResolver;
         hostConfig?: object;
         load?: stardust.LoadFallback;
         themes?: stardust.ThemeInfo[];
@@ -512,6 +513,11 @@ declare namespace stardust {
     type fieldTargetAddedCallback<T> = (field: T, properties: qix.GenericObjectProperties)=>void;
 
     type fieldTargetRemovedCallback<T> = (field: T, properties: qix.GenericObjectProperties, index: number)=>void;
+
+    /**
+     * Resolves whether a flag is enabled. Called on each flag check.
+     */
+    type FlagResolver = (flag: string)=>boolean;
 
     interface Flags {
         /**

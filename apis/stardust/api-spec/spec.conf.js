@@ -23,6 +23,7 @@ module.exports = {
     parse: {
       types: {
         undefined: {},
+        Record: {},
         'qix.NxAppLayout': {},
         'qix.GenericObject': {},
         'qix.Global': {},
