@@ -239,6 +239,60 @@ describe('nucleus', () => {
     });
   });
 
+  describe('flag resolvers', () => {
+    beforeEach(() => {
+      flagsModule.default.mockRestore();
+    });
+
+    test.each([
+      ['built-in defaults', [{}], [true, false, false]],
+      ['object overrides', [{ flags: { KPI_REACTCOLORPICKER: false, foo: true } }], [false, true, false]],
+      ['a callback replacing defaults', [{ flags: (flag) => flag === 'foo' }], [false, true, false]],
+      [
+        'a callback replacing an object',
+        [{ flags: { foo: true } }, { flags: (flag) => flag === 'bar' }],
+        [false, false, true],
+      ],
+      [
+        'objects overriding a callback',
+        [{ flags: () => true }, { flags: { KPI_REACTCOLORPICKER: false, foo: false } }, { flags: { foo: true } }, {}],
+        [false, true, true],
+      ],
+      [
+        'a callback replacing an earlier callback',
+        [{ flags: () => true }, { flags: () => false }],
+        [false, false, false],
+      ],
+    ])('should resolve %s', (_, configs, expected) => {
+      const configured = configs.reduce((scope, config) => scope.createConfiguration(config), Nuked);
+      configured('app');
+      const { flags } = typesFnMock.mock.lastCall[0].halo.public.galaxy;
+      expect(['KPI_REACTCOLORPICKER', 'foo', 'bar'].map(flags.isEnabled)).toEqual(expected);
+    });
+
+    test('should resolve callbacks lazily and apply instance overrides without changing earlier scopes', () => {
+      const values = { foo: true, bar: false };
+      const resolver = jest.fn((flag) => values[flag]);
+      const configured = Nuked.createConfiguration({ flags: resolver });
+      const overrides = { foo: false };
+      configured('app', { flags: overrides });
+      const { flags } = typesFnMock.mock.lastCall[0].halo.public.galaxy;
+
+      expect(resolver).not.toHaveBeenCalled();
+      overrides.foo = true;
+      expect(flags.isEnabled('foo')).toBe(false);
+      expect(resolver).not.toHaveBeenCalled();
+      expect(flags.isEnabled('bar')).toBe(false);
+      values.bar = true;
+      expect(flags.isEnabled('bar')).toBe(true);
+
+      configured('app');
+      const originalFlags = typesFnMock.mock.lastCall[0].halo.public.galaxy.flags;
+      expect(originalFlags.isEnabled('foo')).toBe(true);
+      expect(Nuked.config.flags.KPI_REACTCOLORPICKER).toBe(true);
+    });
+  });
+
   describe('render', () => {
     test('should render using create-session-object when no id provided', async () => {
       const nuked = Nuked();
