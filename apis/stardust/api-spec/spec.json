@@ -887,27 +887,6 @@
           "optional": true,
           "type": "#/definitions/Context"
         },
-        "flags": {
-          "description": "Feature flags. Objects override explicit keys from earlier scopes; a function replaces all earlier flags, including built-in defaults. Later objects override explicit keys and delegate other flags to the function.",
-          "optional": true,
-          "kind": "union",
-          "items": [
-            {
-              "type": "Record",
-              "generics": [
-                {
-                  "type": "string"
-                },
-                {
-                  "type": "boolean"
-                }
-              ]
-            },
-            {
-              "type": "#/definitions/FlagResolver"
-            }
-          ]
-        },
         "hostConfig": {
           "description": "Qlik api compatible host config, see https://github.com/qlik-oss/qlik-api-ts/blob/main/docs/authentication.md#the-host-config",
           "optional": true,
@@ -1731,19 +1710,6 @@
           "type": "number"
         }
       ]
-    },
-    "FlagResolver": {
-      "description": "Resolves whether a flag is enabled. Called on each flag check.",
-      "kind": "function",
-      "params": [
-        {
-          "name": "flag",
-          "type": "string"
-        }
-      ],
-      "returns": {
-        "type": "boolean"
-      }
     },
     "Flags": {
       "kind": "interface",
