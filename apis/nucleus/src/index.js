@@ -16,7 +16,7 @@ import createSessionObject from './object/create-session-object';
 import createObject from './object/create-object';
 import get from './object/get-generic-object';
 import raceWithAbort from './utils/abort-utils';
-import flagsFn from './flags/flags';
+import flagsFn, { mergeFlags } from './flags/flags';
 import { create as typesFn } from './sn/types';
 import uid from './object/uid';
 import eventmixin from './selections/event-mixin';
@@ -185,7 +185,7 @@ const mergeConfigs = (base, c) => ({
   },
   types: mergeArray(base.types, c.types),
   themes: mergeArray(base.themes, c.themes),
-  flags: mergeObj(base.flags, c.flags),
+  flags: mergeFlags(base.flags, c.flags),
   hostConfig: c.hostConfig || base.hostConfig,
   anything: mergeObj(base.anything, c.anything),
 });

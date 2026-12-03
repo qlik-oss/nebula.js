@@ -337,8 +337,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/ui
       '@qlik/api':
-        specifier: 2.27.0
-        version: 2.27.0
+        specifier: 2.28.0
+        version: 2.28.0
       '@qlik/chart-modules':
         specifier: 1.13.0
         version: 1.13.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@mui/material@7.3.11(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -433,8 +433,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/ui
       '@qlik/api':
-        specifier: 2.27.0
-        version: 2.27.0
+        specifier: 2.28.0
+        version: 2.28.0
       '@rollup/plugin-babel':
         specifier: 7.1.0
         version: 7.1.0(@babel/core@7.29.16(supports-color@11.0.0))(@types/babel__core@7.20.5)(rollup@4.68.8)(supports-color@11.0.0)
@@ -738,8 +738,8 @@ importers:
         specifier: workspace:*
         version: link:../build
       '@qlik/api':
-        specifier: 2.27.0
-        version: 2.27.0
+        specifier: 2.28.0
+        version: 2.28.0
       body-parser:
         specifier: 2.4.0
         version: 2.4.0(supports-color@11.0.0)
@@ -762,8 +762,8 @@ importers:
         specifier: 1.0.38
         version: 1.0.38(supports-color@11.0.0)
       puppeteer:
-        specifier: 25.18.1
-        version: 25.18.1
+        specifier: 25.19.0
+        version: 25.19.0
       regenerator-runtime:
         specifier: 0.14.1
         version: 0.14.1
@@ -3100,12 +3100,25 @@ packages:
       yauzl:
         optional: true
 
+  '@puppeteer/browsers@3.3.0':
+    resolution: {integrity: sha512-ZiOVHQ5KmsinwZJMwRc/a3xsGHbi9dRuAyf2gq4i9J5vRaI4r7SSIaJUniF1JVClG+qNoVdtBBWfL08N9Oib6g==}
+    engines: {node: '>=22.12.0'}
+    hasBin: true
+    peerDependencies:
+      proxy-agent: '>=8.0.1'
+      yauzl: ^2.10.0 || ^3.4.0
+    peerDependenciesMeta:
+      proxy-agent:
+        optional: true
+      yauzl:
+        optional: true
+
   '@qlik/api@2.25.0':
     resolution: {integrity: sha512-Ixui3E7wbbXasqSf2LxpIVcWTYmowyUC2g45xJRX7Pi/4r7qHiuKoXxkVcjBFaAhqYR8+VWNnCyGQox19fV3uw==}
     engines: {node: '>=20.0.0'}
 
-  '@qlik/api@2.27.0':
-    resolution: {integrity: sha512-khCRzcOrrmkxIsddKEb5AMAwrri7IhE+RWxYVPeEkyvyuO53FkZtHiVKPV9Dvpvpu3Ok6E5EezqiEsVUY5fsWg==}
+  '@qlik/api@2.28.0':
+    resolution: {integrity: sha512-GZAcqLfFfUISqsoFLBgkzAKTOpUBJL/U7831ATksnE0NXiWo9WB/CBQDGWCNqQT7LLbEsii9jJoTNoPD6W0CFA==}
     engines: {node: '>=20.0.0'}
 
   '@qlik/browserslist-config@3.1.0':
@@ -4893,6 +4906,9 @@ packages:
 
   devtools-protocol@0.0.1717327:
     resolution: {integrity: sha512-3RDLDzyvv8XAYf1L+TL1og0EEk0eOW1Jn0yi88uG6Bj8fUKO1ZKfgNtwbJkqf5SWdPDS4VGEPxwdUWz78V6Xcg==}
+
+  devtools-protocol@0.0.1724436:
+    resolution: {integrity: sha512-GcO1782pvzpmY4pQO1zjr8WZ95Wv8GodOs0v5J9QWwLGulTzfYIYECEd9iUsnqJmcehu+VMKxZquvjY8T2jhAA==}
 
   dns-packet@5.6.1:
     resolution: {integrity: sha512-l4gcSouhcgIKRvyy99RNVOgxXiicE+2jZoNmaNmZ6JXiGajBOJAesk1OBlJuM5k2c+eudGdLxDqXuPCKIj6kpw==}
@@ -7691,8 +7707,8 @@ packages:
     resolution: {integrity: sha512-YAgBitkd+K9gxRt+wzBAFTTkGjkC8aC2o4OxofsU8JUy2nnK/RflTCJ9bRCvCMNbq9TPhqFk4Phz98otN9FrGg==}
     engines: {node: '>=22.12.0'}
 
-  puppeteer-core@25.18.1:
-    resolution: {integrity: sha512-C0wHOJHDfAggGBtN5uUfsJGpeSKtPL5jzhgQYDuz4XKeOG1FUkxeZI2M5yK7AUyrdHO+RgDuiCfjmOpcw3PYTA==}
+  puppeteer-core@25.19.0:
+    resolution: {integrity: sha512-F4pw8kpSczJS3TCHBw7/qskDxv4cMj09oOv7BwhHGYOerxLF1Sk2t4tpWlLvy6Vx/mM6TuqkDj4j0j3PRN1FiA==}
     engines: {node: '>=22.12.0'}
 
   puppeteer@25.17.0:
@@ -7700,8 +7716,8 @@ packages:
     engines: {node: '>=22.12.0'}
     hasBin: true
 
-  puppeteer@25.18.1:
-    resolution: {integrity: sha512-fCsfwERKluvC84jsVyhDoBZMNuI8t5FFnWXcTdH1vn3NhMk6clZcrF0Da2se6/Hj6CBJ+2PRPpqeV0qPIETeJA==}
+  puppeteer@25.19.0:
+    resolution: {integrity: sha512-38yJg6bAi6TOfQr/UTKllIVfm5zMWxBzURETCF3mzSylKQr9yUMyLz7YMl2yJCgfkJfhRl+j0qeKtm++X4J68w==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -12669,6 +12685,11 @@ snapshots:
       modern-tar: 0.8.7
       yargs: 18.2.0
 
+  '@puppeteer/browsers@3.3.0':
+    dependencies:
+      modern-tar: 0.8.7
+      yargs: 18.2.0
+
   '@qlik/api@2.25.0':
     dependencies:
       enigma.js: 2.15.0
@@ -12679,7 +12700,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@qlik/api@2.27.0':
+  '@qlik/api@2.28.0':
     dependencies:
       enigma.js: 2.15.0
       extend: 3.0.2
@@ -14021,6 +14042,12 @@ snapshots:
       mitt: 3.0.1
       zod: 4.6.7
 
+  chromium-bidi@157.0.8090-0(devtools-protocol@0.0.1724436):
+    dependencies:
+      devtools-protocol: 0.0.1724436
+      mitt: 3.0.1
+      zod: 4.6.7
+
   ci-info@3.9.0: {}
 
   ci-info@4.3.1: {}
@@ -14489,6 +14516,8 @@ snapshots:
   detect-newline@3.1.0: {}
 
   devtools-protocol@0.0.1717327: {}
+
+  devtools-protocol@0.0.1724436: {}
 
   dns-packet@5.6.1:
     dependencies:
@@ -17799,11 +17828,11 @@ snapshots:
       - utf-8-validate
       - yauzl
 
-  puppeteer-core@25.18.1:
+  puppeteer-core@25.19.0:
     dependencies:
-      '@puppeteer/browsers': 3.2.7
-      chromium-bidi: 157.0.8090-0(devtools-protocol@0.0.1717327)
-      devtools-protocol: 0.0.1717327
+      '@puppeteer/browsers': 3.3.0
+      chromium-bidi: 157.0.8090-0(devtools-protocol@0.0.1724436)
+      devtools-protocol: 0.0.1724436
       typed-query-selector: 2.12.4
       webdriver-bidi-protocol: 1.0.2
       ws: 8.23.0
@@ -17827,13 +17856,13 @@ snapshots:
       - utf-8-validate
       - yauzl
 
-  puppeteer@25.18.1:
+  puppeteer@25.19.0:
     dependencies:
-      '@puppeteer/browsers': 3.2.7
-      chromium-bidi: 157.0.8090-0(devtools-protocol@0.0.1717327)
-      devtools-protocol: 0.0.1717327
+      '@puppeteer/browsers': 3.3.0
+      chromium-bidi: 157.0.8090-0(devtools-protocol@0.0.1724436)
+      devtools-protocol: 0.0.1724436
       lilconfig: 3.1.5
-      puppeteer-core: 25.18.1
+      puppeteer-core: 25.19.0
       typed-query-selector: 2.12.4
     transitivePeerDependencies:
       - bufferutil
