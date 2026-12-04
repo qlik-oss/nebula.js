@@ -28,11 +28,11 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@babel/cli": "8.1.0",
-    "@babel/core": "8.1.3",
+    "@babel/cli": "8.1.4",
+    "@babel/core": "8.1.4",
     "@babel/helper-plugin-utils": "8.0.1",
     "@babel/plugin-proposal-object-rest-spread": "7.20.7",
-    "@babel/preset-env": "8.0.7",
+    "@babel/preset-env": "8.1.4",
     "@nebula.js/stardust": "workspace:*",
     "@rollup/plugin-babel": "7.1.0",
     "@rollup/plugin-commonjs": "29.0.3",

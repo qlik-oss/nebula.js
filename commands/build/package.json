@@ -22,12 +22,12 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@babel/cli": "8.1.0",
-    "@babel/core": "8.1.3",
+    "@babel/cli": "8.1.4",
+    "@babel/core": "8.1.4",
     "@babel/helper-plugin-utils": "8.0.1",
     "@babel/plugin-proposal-object-rest-spread": "7.20.7",
     "@babel/plugin-transform-react-jsx": "8.0.1",
-    "@babel/preset-env": "8.0.7",
+    "@babel/preset-env": "8.1.4",
     "@babel/preset-react": "8.0.1",
     "@babel/preset-typescript": "8.0.7",
     "@qlik/browserslist-config": "^3.1.0",
