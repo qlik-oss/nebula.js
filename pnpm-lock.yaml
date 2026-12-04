@@ -611,7 +611,7 @@ importers:
         specifier: 3.0.2
         version: 3.0.2
       postcss:
-        specifier: ^8.5.33
+        specifier: ^8.5.34
         version: 8.5.34
       rollup:
         specifier: 4.68.8
