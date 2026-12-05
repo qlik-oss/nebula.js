@@ -52,7 +52,7 @@
     "webpack": "5.113.0",
     "webpack-cli": "7.3.1",
     "webpack-dev-server": "6.1.0",
-    "ws": "8.23.0",
+    "ws": "8.23.1",
     "yargs": "18.2.0"
   },
   "devDependencies": {
