@@ -757,7 +757,7 @@ importers:
         version: 3.0.2
       html-webpack-plugin:
         specifier: 5.6.8
-        version: 5.6.8(webpack-cli@7.3.1)(webpack-dev-server@6.1.0)(webpack@5.113.0)
+        version: 5.6.8(webpack@5.113.0)
       portfinder:
         specifier: 1.0.38
         version: 1.0.38(supports-color@11.0.0)
@@ -780,8 +780,8 @@ importers:
         specifier: 6.1.0
         version: 6.1.0(supports-color@11.0.0)(webpack-cli@7.3.1)(webpack@5.113.0)
       ws:
-        specifier: 8.23.0
-        version: 8.23.0
+        specifier: 8.23.1
+        version: 8.23.1
       yargs:
         specifier: 18.2.0
         version: 18.2.0
@@ -9093,6 +9093,18 @@ packages:
       utf-8-validate:
         optional: true
 
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
   wsl-utils@1.0.1:
     resolution: {integrity: sha512-c16PKLIRxBYpR3jSWsdS7SFp0COm5SOQdiFjY818dYFHJbMGuLBszpF07LBWmOS1uzrHa9VGdynsEgoeKy0oOQ==}
     engines: {node: '>=20'}
@@ -13132,7 +13144,7 @@ snapshots:
       enigma.js: 2.15.0
       extend: 3.0.2
       lodash-es: 4.18.1
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -13142,7 +13154,7 @@ snapshots:
       enigma.js: 2.15.0
       extend: 3.0.2
       lodash-es: 4.18.1
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -15971,19 +15983,6 @@ snapshots:
       relateurl: 0.2.7
       terser: 5.51.4
 
-  html-webpack-plugin@5.6.8(webpack-cli@7.3.1)(webpack-dev-server@6.1.0)(webpack@5.113.0):
-    dependencies:
-      '@types/html-minifier-terser': 6.1.0
-      html-minifier-terser: 6.1.0
-      lodash: 4.18.1
-      pretty-error: 4.0.0
-      tapable: 2.3.4
-    optionalDependencies:
-      webpack: 5.113.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.34))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)(uglify-js@3.19.3)(webpack-cli@7.3.1)(webpack-dev-server@6.1.0)
-    transitivePeerDependencies:
-      - webpack-cli
-      - webpack-dev-server
-
   html-webpack-plugin@5.6.8(webpack@5.112.2):
     dependencies:
       '@types/html-minifier-terser': 6.1.0
@@ -15993,6 +15992,16 @@ snapshots:
       tapable: 2.3.4
     optionalDependencies:
       webpack: 5.112.2(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.34))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)(uglify-js@3.19.3)(webpack-cli@7.3.1)(webpack-dev-server@6.1.0)
+
+  html-webpack-plugin@5.6.8(webpack@5.113.0):
+    dependencies:
+      '@types/html-minifier-terser': 6.1.0
+      html-minifier-terser: 6.1.0
+      lodash: 4.18.1
+      pretty-error: 4.0.0
+      tapable: 2.3.4
+    optionalDependencies:
+      webpack: 5.113.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.34))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)(uglify-js@3.19.3)(webpack-cli@7.3.1)(webpack-dev-server@6.1.0)
 
   htmlparser2@6.1.0:
     dependencies:
@@ -16865,7 +16874,7 @@ snapshots:
       whatwg-encoding: 3.1.1
       whatwg-mimetype: 4.0.0
       whatwg-url: 14.2.0
-      ws: 8.23.0
+      ws: 8.23.1
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - bufferutil
@@ -18314,7 +18323,7 @@ snapshots:
       devtools-protocol: 0.0.1717327
       typed-query-selector: 2.12.4
       webdriver-bidi-protocol: 1.0.2
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - proxy-agent
@@ -18328,7 +18337,7 @@ snapshots:
       devtools-protocol: 0.0.1724436
       typed-query-selector: 2.12.4
       webdriver-bidi-protocol: 1.0.2
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - proxy-agent
@@ -19554,7 +19563,7 @@ snapshots:
       schema-utils: 4.8.5(webpack@5.112.2)
     optionalDependencies:
       webpack: 5.112.2(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.34))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)(uglify-js@3.19.3)(webpack-cli@7.3.1)(webpack-dev-server@6.1.0)
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -19567,7 +19576,7 @@ snapshots:
       schema-utils: 4.8.5(webpack@5.113.0)
     optionalDependencies:
       webpack: 5.113.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.34))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)(uglify-js@3.19.3)(webpack-cli@7.3.1)(webpack-dev-server@6.1.0)
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -19597,7 +19606,7 @@ snapshots:
       serve-index: 1.9.2(supports-color@11.0.0)
       tinyglobby: 0.2.17
       webpack-dev-middleware: 8.6.3(webpack@5.112.2)
-      ws: 8.23.0
+      ws: 8.23.1
     optionalDependencies:
       webpack: 5.112.2(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.34))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)(uglify-js@3.19.3)(webpack-cli@7.3.1)(webpack-dev-server@6.1.0)
       webpack-cli: 7.3.1(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@6.1.0)(webpack@5.112.2)
@@ -19631,7 +19640,7 @@ snapshots:
       serve-index: 1.9.2(supports-color@11.0.0)
       tinyglobby: 0.2.17
       webpack-dev-middleware: 8.6.3(webpack@5.113.0)
-      ws: 8.23.0
+      ws: 8.23.1
     optionalDependencies:
       webpack: 5.113.0(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.34))(csso@4.2.0)(html-minifier-terser@6.1.0)(postcss@8.5.34)(svgo@2.8.4)(uglify-js@3.19.3)(webpack-cli@7.3.1)(webpack-dev-server@6.1.0)
       webpack-cli: 7.3.1(js-yaml@4.3.2)(json5@2.2.3)(webpack-dev-server@6.1.0)(webpack@5.113.0)
@@ -19836,6 +19845,8 @@ snapshots:
       signal-exit: 4.1.0
 
   ws@8.23.0: {}
+
+  ws@8.23.1: {}
 
   wsl-utils@1.0.1:
     dependencies:
