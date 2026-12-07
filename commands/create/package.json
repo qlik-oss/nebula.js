@@ -27,7 +27,7 @@
     "chalk": "6.0.1",
     "ejs": "7.0.2",
     "fs-extra": "11.4.1",
-    "picasso-plugin-q": "2.11.7",
-    "picasso.js": "2.11.7"
+    "picasso-plugin-q": "2.12.0",
+    "picasso.js": "2.12.0"
   }
 }
