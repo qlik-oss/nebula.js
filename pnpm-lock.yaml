@@ -675,11 +675,11 @@ importers:
         specifier: 11.4.1
         version: 11.4.1
       picasso-plugin-q:
-        specifier: 2.11.7
-        version: 2.11.7
+        specifier: 2.12.0
+        version: 2.12.0
       picasso.js:
-        specifier: 2.11.7
-        version: 2.11.7
+        specifier: 2.12.0
+        version: 2.12.0
 
   commands/sense:
     dependencies:
@@ -7523,11 +7523,14 @@ packages:
   picasso-plugin-q@2.11.7:
     resolution: {integrity: sha512-Zjr9+N/2AHtpEENQrinoPOtgpA4lWjVxQQcVZTHG4p/kU+RQ9zUMBCxiWGvpMxXXpf/dvjynKku1L66zxeZ+HQ==}
 
+  picasso-plugin-q@2.12.0:
+    resolution: {integrity: sha512-6LFnzQSVQG+KW4kX6YKTKMo3KpGYHuhCw9HO48h5Rm1bE3xLwP7DkWKxGpadSVCRijdIHlaN40++qzEkxnKA0g==}
+
   picasso.js@2.11.5:
     resolution: {integrity: sha512-5x+7duPtERO2QICshsVTYMf/pQRXYaNQy8+AzSJBGw9ZrNUenCDrL0hkbdJkQW71F3L9fHEXoMB7bW34rDWv/A==}
 
-  picasso.js@2.11.7:
-    resolution: {integrity: sha512-xq9thKTct2PXRgb84haCSebp0xIF7FqOdruTUz4/xwwWO+ZaUEWPKWGrCyq0v/IfePuCIBk21PY9jfima4bh+Q==}
+  picasso.js@2.12.0:
+    resolution: {integrity: sha512-HtSY2iZgxbcx5s65HCqVck/Um6l1q7sRGvTmaVHQ/skfgrjFDjWDRqd+9zI3zGeYUdWYFz0ZbJgbNYBrJIgVXA==}
 
   picocolors@1.1.1:
     resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==}
@@ -18001,9 +18004,11 @@ snapshots:
 
   picasso-plugin-q@2.11.7: {}
 
+  picasso-plugin-q@2.12.0: {}
+
   picasso.js@2.11.5: {}
 
-  picasso.js@2.11.7: {}
+  picasso.js@2.12.0: {}
 
   picocolors@1.1.1: {}
 
