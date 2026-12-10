@@ -337,8 +337,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/ui
       '@qlik/api':
-        specifier: 2.29.1
-        version: 2.29.1
+        specifier: 2.30.0
+        version: 2.30.0
       '@qlik/chart-modules':
         specifier: 1.14.0
         version: 1.14.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@mui/material@7.3.11(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -433,8 +433,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/ui
       '@qlik/api':
-        specifier: 2.29.1
-        version: 2.29.1
+        specifier: 2.30.0
+        version: 2.30.0
       '@rollup/plugin-babel':
         specifier: 7.2.0
         version: 7.2.0(@babel/core@7.29.16(supports-color@11.0.0))(@types/babel__core@7.20.5)(rollup@4.69.2)(supports-color@11.0.0)
@@ -738,8 +738,8 @@ importers:
         specifier: workspace:*
         version: link:../build
       '@qlik/api':
-        specifier: 2.29.1
-        version: 2.29.1
+        specifier: 2.30.0
+        version: 2.30.0
       body-parser:
         specifier: 2.4.0
         version: 2.4.0(supports-color@11.0.0)
@@ -3270,8 +3270,8 @@ packages:
     resolution: {integrity: sha512-Ixui3E7wbbXasqSf2LxpIVcWTYmowyUC2g45xJRX7Pi/4r7qHiuKoXxkVcjBFaAhqYR8+VWNnCyGQox19fV3uw==}
     engines: {node: '>=20.0.0'}
 
-  '@qlik/api@2.29.1':
-    resolution: {integrity: sha512-ewDl0l7yZgmtZg94mOZbhzEADyzRorw9BV83NWb3gqpBHMVZN0zBvCkVHFBNDJo54eXfqcW19DKJEc8INjhHNQ==}
+  '@qlik/api@2.30.0':
+    resolution: {integrity: sha512-wg2VlDyUpQIH+hWEWYwG3q76KObWqZIlNv80oEXFQkqAdUwFEjlfGTsz8iVKHYZ3Pr+7haKvnCBJJn59f7ZrXg==}
     engines: {node: '>=20.0.0'}
 
   '@qlik/browserslist-config@3.1.0':
@@ -13166,7 +13166,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@qlik/api@2.29.1':
+  '@qlik/api@2.30.0':
     dependencies:
       enigma.js: 2.15.0
       extend: 3.0.2
