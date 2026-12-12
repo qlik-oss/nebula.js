@@ -385,8 +385,8 @@ importers:
         specifier: 7.2.0
         version: 7.2.0(@babel/core@7.29.16(supports-color@11.0.0))(@types/babel__core@7.20.5)(rollup@4.69.3)(supports-color@11.0.0)
       '@rollup/plugin-terser':
-        specifier: 1.0.2
-        version: 1.0.2(rollup@4.69.3)
+        specifier: 1.1.0
+        version: 1.1.0(rollup@4.69.3)
       cross-env:
         specifier: 10.1.0
         version: 10.1.0
@@ -451,8 +451,8 @@ importers:
         specifier: 6.0.3
         version: 6.0.3(rollup@4.69.3)
       '@rollup/plugin-terser':
-        specifier: 1.0.2
-        version: 1.0.2(rollup@4.69.3)
+        specifier: 1.1.0
+        version: 1.1.0(rollup@4.69.3)
       '@scriptappy/cli':
         specifier: 0.10.6
         version: 0.10.6
@@ -536,8 +536,8 @@ importers:
         specifier: 6.0.3
         version: 6.0.3(rollup@4.69.3)
       '@rollup/plugin-terser':
-        specifier: 1.0.2
-        version: 1.0.2(rollup@4.69.3)
+        specifier: 1.1.0
+        version: 1.1.0(rollup@4.69.3)
       cross-env:
         specifier: 10.1.0
         version: 10.1.0
@@ -602,8 +602,8 @@ importers:
         specifier: 6.0.3
         version: 6.0.3(rollup@4.69.3)
       '@rollup/plugin-terser':
-        specifier: 1.0.2
-        version: 1.0.2(rollup@4.69.3)
+        specifier: 1.1.0
+        version: 1.1.0(rollup@4.69.3)
       chalk:
         specifier: 6.0.1
         version: 6.0.1
@@ -714,8 +714,8 @@ importers:
         specifier: 6.0.3
         version: 6.0.3(rollup@4.69.3)
       '@rollup/plugin-terser':
-        specifier: 1.0.2
-        version: 1.0.2(rollup@4.69.3)
+        specifier: 1.1.0
+        version: 1.1.0(rollup@4.69.3)
       extend:
         specifier: 3.0.2
         version: 3.0.2
@@ -3404,6 +3404,15 @@ packages:
     engines: {node: '>=20.0.0'}
     peerDependencies:
       rollup: ^2.0.0||^3.0.0||^4.0.0
+    peerDependenciesMeta:
+      rollup:
+        optional: true
+
+  '@rollup/plugin-terser@1.1.0':
+    resolution: {integrity: sha512-b6C6M5XyeKyMe+gmoquyRmrKEmaBfgHO1A/Z5NHDV060ECJEfmi4XV/7UuPm2UcT9IHmB65l0Hmi7ZZYSPRAtA==}
+    engines: {node: '>=20.0.0'}
+    peerDependencies:
+      rollup: ^2.0.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
@@ -13367,7 +13376,7 @@ snapshots:
     optionalDependencies:
       rollup: 4.68.3
 
-  '@rollup/plugin-terser@1.0.2(rollup@4.69.3)':
+  '@rollup/plugin-terser@1.1.0(rollup@4.69.3)':
     dependencies:
       serialize-javascript: 7.1.4
       smob: 1.6.2
