@@ -439,8 +439,8 @@ importers:
         specifier: 7.2.0
         version: 7.2.0(@babel/core@7.29.16(supports-color@11.0.0))(@types/babel__core@7.20.5)(rollup@4.69.3)(supports-color@11.0.0)
       '@rollup/plugin-commonjs':
-        specifier: 29.0.3
-        version: 29.0.3(rollup@4.69.3)
+        specifier: 29.1.0
+        version: 29.1.0(rollup@4.69.3)
       '@rollup/plugin-json':
         specifier: 6.2.0
         version: 6.2.0(rollup@4.69.3)
@@ -524,8 +524,8 @@ importers:
         specifier: 7.2.0
         version: 7.2.0(@babel/core@7.29.16(supports-color@11.0.0))(@types/babel__core@7.20.5)(rollup@4.69.3)(supports-color@11.0.0)
       '@rollup/plugin-commonjs':
-        specifier: 29.0.3
-        version: 29.0.3(rollup@4.69.3)
+        specifier: 29.1.0
+        version: 29.1.0(rollup@4.69.3)
       '@rollup/plugin-json':
         specifier: 6.2.0
         version: 6.2.0(rollup@4.69.3)
@@ -590,8 +590,8 @@ importers:
         specifier: 7.2.0
         version: 7.2.0(@babel/core@8.1.5)(@types/babel__core@7.20.5)(rollup@4.69.3)(supports-color@11.0.0)
       '@rollup/plugin-commonjs':
-        specifier: 29.0.3
-        version: 29.0.3(rollup@4.69.3)
+        specifier: 29.1.0
+        version: 29.1.0(rollup@4.69.3)
       '@rollup/plugin-json':
         specifier: 6.2.0
         version: 6.2.0(rollup@4.69.3)
@@ -705,8 +705,8 @@ importers:
         specifier: 7.2.0
         version: 7.2.0(@babel/core@8.1.5)(@types/babel__core@7.20.5)(rollup@4.69.3)(supports-color@11.0.0)
       '@rollup/plugin-commonjs':
-        specifier: 29.0.3
-        version: 29.0.3(rollup@4.69.3)
+        specifier: 29.1.0
+        version: 29.1.0(rollup@4.69.3)
       '@rollup/plugin-node-resolve':
         specifier: 16.0.3
         version: 16.0.3(rollup@4.69.3)
@@ -3350,6 +3350,15 @@ packages:
     engines: {node: '>=16.0.0 || 14 >= 14.17'}
     peerDependencies:
       rollup: ^2.68.0||^3.0.0||^4.0.0
+    peerDependenciesMeta:
+      rollup:
+        optional: true
+
+  '@rollup/plugin-commonjs@29.1.0':
+    resolution: {integrity: sha512-JgYUVs1MX2AtgeaksP4y0wWhc6mVjbGLWElxwycF2uspybSU2Souhsk8FprnhiAdLONVDq6qn9g9vJu6T9g+dw==}
+    engines: {node: '>=16.0.0 || 14 >= 14.17'}
+    peerDependencies:
+      rollup: ^2.68.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
@@ -13292,7 +13301,7 @@ snapshots:
     optionalDependencies:
       rollup: 4.68.3
 
-  '@rollup/plugin-commonjs@29.0.3(rollup@4.69.3)':
+  '@rollup/plugin-commonjs@29.1.0(rollup@4.69.3)':
     dependencies:
       '@rollup/pluginutils': 5.6.1(rollup@4.69.3)
       commondir: 1.0.1
