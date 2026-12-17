@@ -211,6 +211,10 @@
     "value": "Error",
     "comment": "Status text shown when a visualization has layout errors"
   },
+  "Object.Invalid.Info": {
+    "value": "This linked visualization is invalid. The master visualization has been deleted or the link to it has been broken.",
+    "comment": "Info message about invalid visualizations, shown when the object layout has a top level error"
+  },
   "Visualization.Incomplete": {
     "value": "Incomplete visualization",
     "comment": "Status text shown when a visualization is incomplete"

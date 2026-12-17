@@ -246,6 +246,18 @@ const validateCubes = (translator, targets, layout) => {
 };
 
 const validateTargets = async (translator, layout, { targets }, model) => {
+  // Top level layout error, e.g. a linked visualization whose master item has been deleted
+  if (layout.qError) {
+    return [
+      true,
+      {
+        title: translator.get('Visualization.LayoutError'),
+        message: translator.get('Object.Invalid.Info'),
+        data: [],
+      },
+    ];
+  }
+
   // Use a flattened requirements structure to combine all targets
   const { hasUnfulfilledErrors, aggMinD, aggMinM, hasLayoutErrors, layoutErrors } = validateCubes(
     translator,
