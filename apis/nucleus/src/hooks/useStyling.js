@@ -34,6 +34,9 @@ const THEME_OBJECT_TYPE_MAP = {
 };
 
 const getThemeObjectType = (visualization) => {
+  if (typeof visualization !== 'string') {
+    return undefined;
+  }
   if (THEME_OBJECT_TYPE_MAP[visualization.toLowerCase()]) {
     return THEME_OBJECT_TYPE_MAP[visualization.toLowerCase()];
   }
