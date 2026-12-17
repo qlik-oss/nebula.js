@@ -18,5 +18,13 @@
     "@qlik/api": "2.7.0",
     "enigma.js": "2.14.0",
     "parcel": "2.16.4"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  },
+  "pnpm": {
+    "overrides": {
+      "@lezer/lr": "1.4.13"
+    }
   }
 }
