@@ -1,0 +1,5 @@
+overrides:
+  # @lezer/lr 1.4.14 throws "Undefined dialect json specified" in
+  # @mischnic/json-sourcemap, which breaks Parcel builds.
+  # Remove once fixed upstream (parcel-bundler/parcel#10422).
+  '@lezer/lr': 1.4.13

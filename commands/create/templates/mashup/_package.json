@@ -21,10 +21,5 @@
   },
   "overrides": {
     "@lezer/lr": "1.4.13"
-  },
-  "pnpm": {
-    "overrides": {
-      "@lezer/lr": "1.4.13"
-    }
   }
 }
