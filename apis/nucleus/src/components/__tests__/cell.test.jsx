@@ -608,6 +608,49 @@ describe('<Cell />', () => {
       expect(ftypes[0].props.data[0].title).toBe('Visualization.UnfulfilledCalculationCondition');
     });
 
+    test('should render top level layout error', async () => {
+      layout.qError = { qErrorCode: 7000 };
+      const getProperties = jest.fn();
+      const sn = {
+        generator: {
+          qae: {
+            data: {
+              targets: [
+                {
+                  layoutPath: '/foo',
+                  resolveLayout: () => ({ qDimensionInfo: [], qMeasureInfo: [] }),
+                  dimensions: {
+                    min: () => 1,
+                    max: () => 1,
+                    description: () => 'Column',
+                  },
+                  measures: {
+                    min: () => 1,
+                    max: () => 1,
+                    description: () => 'Size',
+                  },
+                },
+              ],
+            },
+          },
+        },
+      };
+      const types = {
+        get: jest.fn().mockReturnValue({
+          supernova: async () => ({ create: () => sn }),
+        }),
+        getSupportedVersion: jest.fn().mockReturnValue('1.0.0'),
+      };
+      await render({ types, model: { getProperties } });
+
+      const ftypes = renderer.root.findAllByType(CError);
+      expect(ftypes).toHaveLength(1);
+      expect(ftypes[0].props.title).toBe('Visualization.LayoutError');
+      expect(ftypes[0].props.message).toBe('Object.Invalid.Info');
+      expect(ftypes[0].props.data).toEqual([]);
+      expect(getProperties).not.toHaveBeenCalled();
+    });
+
     test('should go modal (selections)', async () => {
       layout.qSelectionInfo = { qInSelections: true };
       const model = {
