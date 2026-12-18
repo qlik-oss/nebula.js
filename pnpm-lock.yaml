@@ -340,8 +340,8 @@ importers:
         specifier: 2.32.0
         version: 2.32.0
       '@qlik/chart-modules':
-        specifier: 1.14.0
-        version: 1.14.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@mui/material@7.3.11(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 1.16.0
+        version: 1.16.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@mui/material@7.3.11(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@testing-library/dom':
         specifier: ^10.4.2
         version: 10.4.2
@@ -3301,8 +3301,8 @@ packages:
   '@qlik/browserslist-config@3.1.0':
     resolution: {integrity: sha512-cu9asSOoJhSl5B2hiyNOD3WPDxZ1eMjhaB5f1Q0RtZ/ca5IA0gz6w6nNTb9iF0PseT/uTqwwpQcXOeuMkT8wJA==}
 
-  '@qlik/chart-modules@1.14.0':
-    resolution: {integrity: sha512-mvwAfsumk12uzn9LXoz60vo2wjKFTBRpsZOP291xYjgj7kdoKTODzhWPfKUGfMJOSSpNRYeM8syjiheKg8TbAg==}
+  '@qlik/chart-modules@1.16.0':
+    resolution: {integrity: sha512-J1irn5EGwyJN+zHYYHSQs9jrpfC+Lm2HT6ZOD6biS8VhsWGLyj8GUD1pBfHkiAoP7NFuuwoJPUOaZZGu5/6FeA==}
     peerDependencies:
       '@emotion/react': ^11.0.0
       '@emotion/styled': ^11.0.0
@@ -3313,8 +3313,8 @@ packages:
   '@qlik/modifiers@0.13.0':
     resolution: {integrity: sha512-0PSeO3/XZ4D/ARsqdtpqWNQYr9GTq3nbTVE9e7E4QDsEy/EMnUc2fm1BjDvncJGm+sBmDBHlnqE6FnzC8+99aQ==}
 
-  '@qlik/sprout-icons@0.23.0':
-    resolution: {integrity: sha512-I06cR3n5ngvYjpxxoYf/BsufDx7Es5yrTSg2Qpni4eG6KH1BXBtwbIXcFtH8CFvCgP9/XU6Ex2AX4Ucx553i+A==}
+  '@qlik/sprout-icons@0.24.0':
+    resolution: {integrity: sha512-HlCGI7ZjWB0kWE/WywGXKqoeiqCCTyZ7ocnJKOxx6uezT8f+U525paVavH5t9bKVn+pxYUvVyrFDqrbpOuUpIQ==}
 
   '@remix-run/route-pattern@0.22.1':
     resolution: {integrity: sha512-czdGJWh09Lapvcqt7Vb09KlrU2PhRJ8xQaI+AItTuD9aDJ5MAgxnS38lnys6Ll+6RJEqPiaUqTwIQhVLwFvv+w==}
@@ -7571,9 +7571,6 @@ packages:
 
   picasso-plugin-q@2.11.5:
     resolution: {integrity: sha512-JliuiOk8DUYCYhE7iRKzVtMTNNeX3+NEoqiSERuAi1/9C53E2l+UcVT2jY2vK57/h2s2DGk5MOxeJwCe0sxD5g==}
-
-  picasso-plugin-q@2.11.7:
-    resolution: {integrity: sha512-Zjr9+N/2AHtpEENQrinoPOtgpA4lWjVxQQcVZTHG4p/kU+RQ9zUMBCxiWGvpMxXXpf/dvjynKku1L66zxeZ+HQ==}
 
   picasso-plugin-q@2.12.0:
     resolution: {integrity: sha512-6LFnzQSVQG+KW4kX6YKTKMo3KpGYHuhCw9HO48h5Rm1bE3xLwP7DkWKxGpadSVCRijdIHlaN40++qzEkxnKA0g==}
@@ -13242,23 +13239,23 @@ snapshots:
 
   '@qlik/browserslist-config@3.1.0': {}
 
-  '@qlik/chart-modules@1.14.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@mui/material@7.3.11(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@qlik/chart-modules@1.16.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@mui/material@7.3.11(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@emotion/react': 11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0)
       '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0)
       '@mui/material': 7.3.11(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@qlik/modifiers': 0.13.0
-      '@qlik/sprout-icons': 0.23.0
+      '@qlik/sprout-icons': 0.24.0
       d3-color: 3.1.1
       d3-interpolate: 3.0.2
       extend: 3.0.2
-      picasso-plugin-q: 2.11.7
+      picasso-plugin-q: 2.12.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
   '@qlik/modifiers@0.13.0': {}
 
-  '@qlik/sprout-icons@0.23.0': {}
+  '@qlik/sprout-icons@0.24.0': {}
 
   '@remix-run/route-pattern@0.22.1': {}
 
@@ -18066,8 +18063,6 @@ snapshots:
   path-type@4.0.0: {}
 
   picasso-plugin-q@2.11.5: {}
-
-  picasso-plugin-q@2.11.7: {}
 
   picasso-plugin-q@2.12.0: {}
 
