@@ -54,7 +54,7 @@
     "@nebula.js/theme": "workspace:*",
     "@nebula.js/ui": "workspace:*",
     "@qlik/api": "2.32.0",
-    "@rollup/plugin-babel": "7.2.0",
+    "@rollup/plugin-babel": "7.2.1",
     "@rollup/plugin-commonjs": "29.1.0",
     "@rollup/plugin-json": "6.2.0",
     "@rollup/plugin-node-resolve": "16.0.3",
