@@ -22,8 +22,8 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@babel/cli": "8.1.5",
-    "@babel/core": "8.1.5",
+    "@babel/cli": "8.1.7",
+    "@babel/core": "8.1.7",
     "@babel/helper-plugin-utils": "8.1.5",
     "@babel/plugin-proposal-object-rest-spread": "7.20.7",
     "@babel/plugin-transform-react-jsx": "8.1.5",
