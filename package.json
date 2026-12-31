@@ -64,7 +64,7 @@
     "jest-location-mock": "^4.0.1",
     "lerna": "9.0.7",
     "lint-staged": "^17.7.0",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "whatwg-fetch": "^3.6.20"
   },
   "resolutions": {
